@@ -1,0 +1,6 @@
+Node,Parents
+Rain,
+Maintenance,Rain
+Train,"Rain,Maintenance"
+Appointment,Train
+

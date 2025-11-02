@@ -1,0 +1,10 @@
+Node,Parents
+Tiempo,
+CalificacionBase,Tiempo
+Auto,
+Finanzas,CalificacionBase
+ExpAcademica,CalificacionBase
+Referencias,Tiempo
+Trabajo,"Tiempo,CalificacionBase,ExpAcademica,Referencias"
+ContratoFin,"Trabajo,Auto,Finanzas"
+

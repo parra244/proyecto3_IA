@@ -1,0 +1,11 @@
+Tiempo,CalificacionBase,P
+Despejado,Alta,0.7
+Despejado,Media,0.25
+Despejado,Baja,0.05
+Lluvioso,Alta,0.5
+Lluvioso,Media,0.35
+Lluvioso,Baja,0.15
+Tormenta,Alta,0.3
+Tormenta,Media,0.4
+Tormenta,Baja,0.3
+
